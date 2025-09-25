@@ -1,16 +1,41 @@
-# React + Vite
+This repository contains solutions for the Working with React exercises as part of the eHA Academy Advanced Cohort program.
+Each component demonstrates fundamental React concepts like conditional rendering, list rendering, styling, grouping, and filtering.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Exercises Overview
+Exercise 1: Shopping List
 
-Currently, two official plugins are available:
+Display a shopping list.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Strike through "Eggs" to mark it as bought.
 
-## React Compiler
+Exercise 2: Product List
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Render products with prices.
 
-## Expanding the ESLint configuration
+Highlight (in red) items priced above $500.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Exercise 3: Menu Categories
+
+Display categories as headings.
+
+Show items in nested <ul> lists.
+
+Exercise 4: Book List
+
+Render book titles inside an <ol>.
+
+Exercise 5: Animal Filter
+
+Filter and display only animals that start with "E".
+
+Exercise 6: Student Groups
+
+Use reduce() to group students by grade.
+
+Display each grade with a nested list of student names.
+
+Exercise 7: Message List
+
+If messages array is empty → show "No new messages".
+
+Otherwise, render the list of messages.
